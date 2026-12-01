@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-11-30T23:55:30Z",
+ "generatedAt": "2026-12-01T01:01:11Z",
  "source": "GLOBAL DEAL HUNTER 情报中心",
  "version": 1,
- "count": 361,
+ "count": 358,
  "categories": [
   {
    "key": "ai",
@@ -3662,62 +3662,6 @@
   },
   {
    "category": "ai",
-   "conditions": "New accounts receive $20; $500 in credits requires a team application. Source does not specify other eligibility terms.",
-   "conditionsEn": "New accounts receive $20; $500 in credits requires a team application. Source does not specify other eligibility terms.",
-   "conditionsZh": "新账户可获 $20；$500 额度需提交团队申请；来源未注明其他资格条款。",
-   "endsAt": null,
-   "firstSeenAt": "2026-11-22T01:34:16.892Z",
-   "freeType": "混合优惠",
-   "lastVerifiedAt": "2026-11-22T11:31:19.962Z",
-   "market": "global",
-   "offer": "$20 for new accounts and $500 in credits upon team application.",
-   "offerEn": "$20 for new accounts and $500 in credits upon team application.",
-   "offerZh": "新账户可获 $20，团队申请可获 $500 额度。",
-   "officialUrl": "",
-   "regions": "Not specified in source",
-   "regionsEn": "Not specified in source",
-   "regionsZh": "来源未注明",
-   "riskEn": "Credits may have usage limits or expiry; check the terms on the official Superlinked site before applying.",
-   "riskNote": "Credits may have usage limits or expiry; check the terms on the official Superlinked site before applying.",
-   "riskZh": "额度可能有使用范围或有效期限制，申请前请在 Superlinked 官网确认条款。",
-   "saved": false,
-   "sourceName": "aideal.kr",
-   "sourceUrl": "https://aideal.kr/en/d/2709",
-   "startsAt": null,
-   "status": "active",
-   "steps": [
-    "Open the source page",
-    "Create a new Superlinked account",
-    "Submit a team application as instructed to claim the $500 credits"
-   ],
-   "stepsEn": [
-    "Open the source page",
-    "Create a new Superlinked account",
-    "Submit a team application as instructed to claim the $500 credits"
-   ],
-   "stepsZh": [
-    "打开来源页面",
-    "创建新的 Superlinked 账户",
-    "按指引提交团队申请，以领取 $500 额度"
-   ],
-   "title": "Superlinked, $20 for new accounts and $500 in credits upon team application",
-   "titleEn": "Superlinked, $20 for new accounts and $500 in credits upon team application",
-   "titleZh": "Superlinked 新用户奖励 $20，团队申请可获 $500 额度",
-   "valueText": "$20 + $500 credits",
-   "valueTextEn": "$20 + $500 credits",
-   "valueTextZh": "$20 + $500 额度",
-   "valueUsd": 520,
-   "vendor": "Superlinked",
-   "verified": false,
-   "linkType": "source",
-   "accessUrl": "https://aideal.kr/en/d/2709",
-   "regionCodes": [
-    "unspecified"
-   ],
-   "collectedAt": "2026-11-30T23:55:30Z"
-  },
-  {
-   "category": "ai",
    "conditions": "Requires paid Flux TTS usage; bonus credits are matched 1:1 up to $500.",
    "conditionsEn": "Requires paid Flux TTS usage; bonus credits are matched 1:1 up to $500.",
    "conditionsZh": "需付费使用 Flux TTS；奖励额度按 1:1 匹配，最高 $500。",
@@ -3830,62 +3774,6 @@
     "us"
    ],
    "collectedAt": "2026-11-22T23:55:08Z"
-  },
-  {
-   "category": "other",
-   "conditions": "Not specified in the source",
-   "conditionsEn": "Not specified in the source",
-   "conditionsZh": "来源未注明",
-   "endsAt": null,
-   "firstSeenAt": "2026-11-18T17:44:17.569Z",
-   "freeType": "混合优惠",
-   "lastVerifiedAt": "2026-11-19T17:37:55.020Z",
-   "market": "asia",
-   "offer": "Get a S$50 FairPrice voucher plus up to US$500 in stocks in the latest eToro promotion in Singapore.",
-   "offerEn": "Get a S$50 FairPrice voucher plus up to US$500 in stocks in the latest eToro promotion in Singapore.",
-   "offerZh": "在新加坡最新 eToro 推广中，可获得 S$50 FairPrice 礼券及最高 US$500 股票。",
-   "officialUrl": "",
-   "regions": "Singapore",
-   "regionsEn": "Singapore",
-   "regionsZh": "新加坡",
-   "riskEn": "Stock values can fluctuate; check the promotion terms on the page.",
-   "riskNote": "Stock values can fluctuate; check the promotion terms on the page.",
-   "riskZh": "股票价值可能波动，请查看页面上的推广条款。",
-   "saved": false,
-   "sourceName": "growbeansprout.com",
-   "sourceUrl": "https://growbeansprout.com/etoro-promotion-fb",
-   "startsAt": null,
-   "status": "active",
-   "steps": [
-    "Open the link",
-    "Register or sign in to eToro",
-    "Follow the instructions on the page to qualify for the voucher and stocks"
-   ],
-   "stepsEn": [
-    "Open the link",
-    "Register or sign in to eToro",
-    "Follow the instructions on the page to qualify for the voucher and stocks"
-   ],
-   "stepsZh": [
-    "打开链接",
-    "注册或登录 eToro",
-    "按页面指引参与，以获得礼券与股票奖励"
-   ],
-   "title": "eToro Promotion: Get a S$50 FairPrice voucher plus up to US$500 in stocks",
-   "titleEn": "eToro Promotion: Get a S$50 FairPrice voucher plus up to US$500 in stocks",
-   "titleZh": "eToro 推广：获 S$50 FairPrice 礼券及最高 US$500 股票",
-   "valueText": "Up to US$500 + S$50",
-   "valueTextEn": "Up to US$500 + S$50",
-   "valueTextZh": "最高 US$500 + S$50",
-   "valueUsd": 500,
-   "vendor": "eToro",
-   "verified": false,
-   "linkType": "source",
-   "accessUrl": "https://growbeansprout.com/etoro-promotion-fb",
-   "regionCodes": [
-    "sg"
-   ],
-   "collectedAt": "2026-11-26T23:55:22Z"
   },
   {
    "category": "travel",
@@ -17275,65 +17163,6 @@
     "unspecified"
    ],
    "collectedAt": "2026-11-19T05:54:39Z"
-  },
-  {
-   "category": "ecommerce",
-   "conditions": "Get a free $10 Best Buy eGift Card with $100 Amazon, as listed in the post. The post does not specify the qualifying $100 Amazon item, other terms, or an end date in the post text. See the linked source page for full terms.",
-   "conditionsEn": "Get a free $10 Best Buy eGift Card with $100 Amazon, as listed in the post. The post does not specify the qualifying $100 Amazon item, other terms, or an end date in the post text. See the linked source page for full terms.",
-   "conditionsZh": "按帖子所列，消费 $100 Amazon 可获赠 $10 Best Buy 电子礼品卡。帖子正文未说明符合条件的 $100 Amazon 商品、其他规则或截止日期；请以链接来源页的完整规则为准。",
-   "endsAt": null,
-   "firstSeenAt": "2026-11-19T01:34:14.981Z",
-   "freeType": "混合优惠",
-   "lastVerifiedAt": "2026-11-19T01:34:11.345Z",
-   "market": "western",
-   "offer": "Get a free $10 Best Buy eGift Card with $100 Amazon, as listed in the day's top-deals roundup.",
-   "offerEn": "Get a free $10 Best Buy eGift Card with $100 Amazon, as listed in the day's top-deals roundup.",
-   "offerZh": "消费 $100 Amazon，获赠 $10 Best Buy 电子礼品卡，见当日好价汇总。",
-   "officialUrl": "",
-   "regions": "United States",
-   "regionsEn": "United States",
-   "regionsZh": "美国",
-   "riskEn": "Eligibility and the qualifying purchase may vary; check the terms on the source page before buying. The free gift card is subject to the promotion terms.",
-   "riskNote": "Eligibility and the qualifying purchase may vary; check the terms on the source page before buying. The free gift card is subject to the promotion terms.",
-   "riskZh": "参与资格与符合条件的商品可能有不同，购买前请核对来源页规则；赠品以活动规则为准。",
-   "saved": false,
-   "sourceName": "X",
-   "sourceUrl": "https://x.com/Slickdeals/status/2123194667718123985",
-   "startsAt": null,
-   "status": "active",
-   "steps": [
-    "Open the linked source page.",
-    "Find the Best Buy eGift Card deal in the roundup.",
-    "Follow the instructions to complete the qualifying $100 Amazon purchase.",
-    "Receive the free $10 Best Buy eGift Card as described in the promotion."
-   ],
-   "stepsEn": [
-    "Open the linked source page.",
-    "Find the Best Buy eGift Card deal in the roundup.",
-    "Follow the instructions to complete the qualifying $100 Amazon purchase.",
-    "Receive the free $10 Best Buy eGift Card as described in the promotion."
-   ],
-   "stepsZh": [
-    "打开帖子链接的来源页。",
-    "在汇总中找到 Best Buy 电子礼品卡优惠。",
-    "按说明完成符合条件的 $100 Amazon 购买。",
-    "按活动说明领取免费 $10 Best Buy 电子礼品卡。"
-   ],
-   "title": "Free $10 Best Buy eGift Card with $100 Amazon",
-   "titleEn": "Free $10 Best Buy eGift Card with $100 Amazon",
-   "titleZh": "消费 $100 Amazon 赠 $10 Best Buy 电子礼品卡",
-   "valueText": "Free $10 eGift Card",
-   "valueTextEn": "Free $10 eGift Card",
-   "valueTextZh": "免费 $10 礼品卡",
-   "valueUsd": 10,
-   "vendor": "Best Buy",
-   "verified": false,
-   "linkType": "source",
-   "accessUrl": "https://x.com/Slickdeals/status/2123194667718123985",
-   "regionCodes": [
-    "us"
-   ],
-   "collectedAt": "2026-11-30T23:55:30Z"
   },
   {
    "category": "entertainment",
