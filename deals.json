@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-01T01:01:11Z",
+ "generatedAt": "2026-12-02T23:55:24Z",
  "source": "GLOBAL DEAL HUNTER 情报中心",
  "version": 1,
- "count": 358,
+ "count": 354,
  "categories": [
   {
    "key": "ai",
@@ -6733,65 +6733,6 @@
    "collectedAt": "2026-11-20T05:54:35Z"
   },
   {
-   "category": "education",
-   "conditions": "No eligibility restrictions specified in source; annual Coursera Plus subscription, offer ends November 30.",
-   "conditionsEn": "No eligibility restrictions specified in source; annual Coursera Plus subscription, offer ends November 30.",
-   "conditionsZh": "来源未注明资格限制；适用于 Coursera Plus 年费订阅，优惠截至 11 月 30 日。",
-   "endsAt": "2026-11-30",
-   "firstSeenAt": "2026-11-14T05:32:38.895Z",
-   "freeType": "折扣优惠",
-   "lastVerifiedAt": "2026-11-20T09:33:13.131Z",
-   "market": "global",
-   "offer": "Coursera Plus annual subscription is 40% off, saving $160 off the regular $399 price, through November 30.",
-   "offerEn": "Coursera Plus annual subscription is 40% off, saving $160 off the regular $399 price, through November 30.",
-   "offerZh": "Coursera Plus 年费订阅 40% OFF，比原价 $399 立减 $160，优惠截至 11 月 30 日。",
-   "officialUrl": "https://www.coursera.org/courseraplus/special/cplus-annual-november-2026-namer?utm_source=fb&utm_id=52555748957353&adset.id=52555748957553&campaign.id=52555748957353&variant=-0etFmEeipcQojwuFOIA&placement=Others&utm_content=b2c_namer_pro_fb_hyb_img_sin-at_hyb_aff_special_coursera_courseraplus_namer-highlighted-text-android-generic_en_mnk_2026-11-03_november-26-promo-main-campaign_x_x&ad.id=52555749375553&utm_campaign=b2c_namer_special_coursera_ftcof_courseraplus_cx_dr_pro_fb_asc_hyb_us-ca_en_m_hyb_26-11_nov-26-promo&showTouAccept=1&utm_medium=onlineads&action=enroll&utm_term=b2c_namer_special_coursera_cx_pro_fb_us-ca_ctx_ppt_adv-pl-bd_db_hyb_nt_hyb_courseraplus_nov-26-promo-adv_26-11",
-   "regions": "Not specified in source",
-   "regionsEn": "Not specified in source",
-   "regionsZh": "来源未注明",
-   "riskEn": "Check auto-renewal terms for the annual subscription before subscribing.",
-   "riskNote": "Check auto-renewal terms for the annual subscription before subscribing.",
-   "riskZh": "订阅前请留意年费订阅的自动续费条款。",
-   "saved": false,
-   "sourceName": "sherdewan.com",
-   "sourceUrl": "https://sherdewan.com/coursera-plus-black-friday-deal-2026/",
-   "startsAt": null,
-   "status": "active",
-   "steps": [
-    "Open the source link",
-    "Follow the link to the Coursera Plus Black Friday offer",
-    "Subscribe to the annual Coursera Plus plan",
-    "Complete checkout before November 30"
-   ],
-   "stepsEn": [
-    "Open the source link",
-    "Follow the link to the Coursera Plus Black Friday offer",
-    "Subscribe to the annual Coursera Plus plan",
-    "Complete checkout before November 30"
-   ],
-   "stepsZh": [
-    "打开来源链接",
-    "按页面指引进入 Coursera Plus 黑色星期五优惠",
-    "订阅 Coursera Plus 年费套餐",
-    "在 11 月 30 日前完成支付"
-   ],
-   "title": "Coursera Plus Black Friday Deal 2026",
-   "titleEn": "Coursera Plus Black Friday Deal 2026",
-   "titleZh": "Coursera Plus 黑色星期五优惠 2026",
-   "valueText": "40% OFF ($160 off)",
-   "valueTextEn": "40% OFF ($160 off)",
-   "valueTextZh": "40% OFF，立减 $160",
-   "valueUsd": 160,
-   "vendor": "Coursera",
-   "verified": true,
-   "linkType": "official",
-   "accessUrl": "https://www.coursera.org/courseraplus/special/cplus-annual-november-2026-namer?utm_source=fb&utm_id=52555748957353&adset.id=52555748957553&campaign.id=52555748957353&variant=-0etFmEeipcQojwuFOIA&placement=Others&utm_content=b2c_namer_pro_fb_hyb_img_sin-at_hyb_aff_special_coursera_courseraplus_namer-highlighted-text-android-generic_en_mnk_2026-11-03_november-26-promo-main-campaign_x_x&ad.id=52555749375553&utm_campaign=b2c_namer_special_coursera_ftcof_courseraplus_cx_dr_pro_fb_asc_hyb_us-ca_en_m_hyb_26-11_nov-26-promo&showTouAccept=1&utm_medium=onlineads&action=enroll&utm_term=b2c_namer_special_coursera_cx_pro_fb_us-ca_ctx_ppt_adv-pl-bd_db_hyb_nt_hyb_courseraplus_nov-26-promo-adv_26-11",
-   "regionCodes": [
-    "unspecified"
-   ],
-   "collectedAt": "2026-11-20T05:54:35Z"
-  },
-  {
    "category": "ecommerce",
    "conditions": "Price $155.35 with free shipping at Amazon as stated. No promo code or membership requirement is mentioned in the post. Region and end date are not specified in the source.",
    "conditionsEn": "Price $155.35 with free shipping at Amazon as stated. No promo code or membership requirement is mentioned in the post. Region and end date are not specified in the source.",
@@ -9888,62 +9829,6 @@
    "collectedAt": "2026-11-21T19:54:40Z"
   },
   {
-   "category": "ecommerce",
-   "conditions": "Free shipping included; no other conditions stated in the source.",
-   "conditionsEn": "Free shipping included; no other conditions stated in the source.",
-   "conditionsZh": "包含免运费；来源未注明其他条件。",
-   "endsAt": null,
-   "firstSeenAt": "2026-11-18T21:35:03.233Z",
-   "freeType": "折扣优惠",
-   "lastVerifiedAt": "2026-11-18T21:35:00.131Z",
-   "market": "western",
-   "offer": "RYOBI ONE+ 18V Starter Kit with 4Ah Battery & Charger plus ONE+ 18V Fixed Base Router for $79 with free shipping.",
-   "offerEn": "RYOBI ONE+ 18V Starter Kit with 4Ah Battery & Charger plus ONE+ 18V Fixed Base Router for $79 with free shipping.",
-   "offerZh": "RYOBI ONE+ 18V 入门套装（含 4Ah 电池与充电器）加 ONE+ 18V 固定底座修边机 $79，免运费。",
-   "officialUrl": "",
-   "regions": "United States",
-   "regionsEn": "United States",
-   "regionsZh": "美国",
-   "riskEn": "Price may vary with stock; terms are subject to the merchant's page.",
-   "riskNote": "Price may vary with stock; terms are subject to the merchant's page.",
-   "riskZh": "价格可能随库存变化，活动规则以商家页面为准。",
-   "saved": false,
-   "sourceName": "X",
-   "sourceUrl": "https://x.com/Slickdeals/status/2123149323164696582",
-   "startsAt": null,
-   "status": "active",
-   "steps": [
-    "Open the deal link and go to the product page.",
-    "Select the RYOBI ONE+ 18V Starter Kit with 4Ah Battery & Charger and Fixed Base Router bundle.",
-    "Add it to your cart and check out at $79 with free shipping."
-   ],
-   "stepsEn": [
-    "Open the deal link and go to the product page.",
-    "Select the RYOBI ONE+ 18V Starter Kit with 4Ah Battery & Charger and Fixed Base Router bundle.",
-    "Add it to your cart and check out at $79 with free shipping."
-   ],
-   "stepsZh": [
-    "打开帖子链接，前往商品页。",
-    "选择 RYOBI ONE+ 18V 入门套装（含 4Ah 电池与充电器）加固定底座修边机套装。",
-    "加入购物车，以 $79 结账并享免运费。"
-   ],
-   "title": "RYOBI ONE+ 18V Starter Kit with 4Ah Battery & Charger + ONE+ 18V Fixed Base Router for $79 + Free Shipping",
-   "titleEn": "RYOBI ONE+ 18V Starter Kit with 4Ah Battery & Charger + ONE+ 18V Fixed Base Router for $79 + Free Shipping",
-   "titleZh": "RYOBI ONE+ 18V 入门套装加固定底座修边机 $79，免运费",
-   "valueText": "$79 + Free Shipping",
-   "valueTextEn": "$79 + Free Shipping",
-   "valueTextZh": "$79，免运费",
-   "valueUsd": 79,
-   "vendor": "RYOBI",
-   "verified": false,
-   "linkType": "source",
-   "accessUrl": "https://x.com/Slickdeals/status/2123149323164696582",
-   "regionCodes": [
-    "us"
-   ],
-   "collectedAt": "2026-11-18T21:54:55Z"
-  },
-  {
    "category": "software",
    "conditions": "For agencies and service teams; one-time payment of $79. Other restrictions not specified in source.",
    "conditionsEn": "For agencies and service teams; one-time payment of $79. Other restrictions not specified in source.",
@@ -10337,62 +10222,6 @@
     "unspecified"
    ],
    "collectedAt": "2026-11-21T15:55:10Z"
-  },
-  {
-   "category": "ecommerce",
-   "conditions": "Free shipping included; price may vary by size, color, or style.",
-   "conditionsEn": "Free shipping included; price may vary by size, color, or style.",
-   "conditionsZh": "包含免运费；价格可能因尺码、颜色或款式而不同。",
-   "endsAt": null,
-   "firstSeenAt": "2026-11-18T21:35:03.187Z",
-   "freeType": "折扣优惠",
-   "lastVerifiedAt": "2026-11-18T21:35:00.131Z",
-   "market": "western",
-   "offer": "Nike Pegasus 42 Men's Road Running Shoes for $69 with free shipping.",
-   "offerEn": "Nike Pegasus 42 Men's Road Running Shoes for $69 with free shipping.",
-   "offerZh": "Nike Pegasus 42 男士公路跑鞋 $69，免运费。",
-   "officialUrl": "",
-   "regions": "United States",
-   "regionsEn": "United States",
-   "regionsZh": "美国",
-   "riskEn": "Price may vary by size, color, or stock; terms are subject to the merchant's page.",
-   "riskNote": "Price may vary by size, color, or stock; terms are subject to the merchant's page.",
-   "riskZh": "价格可能因尺码、颜色或库存而变化，活动规则以商家页面为准。",
-   "saved": false,
-   "sourceName": "X",
-   "sourceUrl": "https://x.com/Slickdeals/status/2123155663140343839",
-   "startsAt": null,
-   "status": "active",
-   "steps": [
-    "Open the deal link and go to the Nike product page.",
-    "Choose your size and color of the Nike Pegasus 42 Men's Road Running Shoes.",
-    "Add them to your cart and check out at $69 with free shipping."
-   ],
-   "stepsEn": [
-    "Open the deal link and go to the Nike product page.",
-    "Choose your size and color of the Nike Pegasus 42 Men's Road Running Shoes.",
-    "Add them to your cart and check out at $69 with free shipping."
-   ],
-   "stepsZh": [
-    "打开帖子链接，前往 Nike 商品页。",
-    "选择 Nike Pegasus 42 男士公路跑鞋的尺码与颜色。",
-    "加入购物车，以 $69 结账并享免运费。"
-   ],
-   "title": "Nike Pegasus 42 Men's Road Running Shoes for $69 + Free Shipping",
-   "titleEn": "Nike Pegasus 42 Men's Road Running Shoes for $69 + Free Shipping",
-   "titleZh": "Nike Pegasus 42 男士公路跑鞋 $69，免运费",
-   "valueText": "$69 + Free Shipping",
-   "valueTextEn": "$69 + Free Shipping",
-   "valueTextZh": "$69，免运费",
-   "valueUsd": 69,
-   "vendor": "Nike",
-   "verified": false,
-   "linkType": "source",
-   "accessUrl": "https://x.com/Slickdeals/status/2123155663140343839",
-   "regionCodes": [
-    "us"
-   ],
-   "collectedAt": "2026-11-18T21:54:55Z"
   },
   {
    "category": "membership",
@@ -12059,62 +11888,6 @@
     "us"
    ],
    "collectedAt": "2026-11-20T04:04:11Z"
-  },
-  {
-   "category": "ecommerce",
-   "conditions": "Free shipping included; other styles and colors may be priced differently.",
-   "conditionsEn": "Free shipping included; other styles and colors may be priced differently.",
-   "conditionsZh": "包含免运费；其他款式与颜色价格可能不同。",
-   "endsAt": null,
-   "firstSeenAt": "2026-11-18T21:35:03.164Z",
-   "freeType": "折扣优惠",
-   "lastVerifiedAt": "2026-11-18T21:35:00.131Z",
-   "market": "western",
-   "offer": "Calvin Klein Men's Classic Zip-Front Ripstop Bomber Jacket in 4 colors for $40 and more, with free shipping.",
-   "offerEn": "Calvin Klein Men's Classic Zip-Front Ripstop Bomber Jacket in 4 colors for $40 and more, with free shipping.",
-   "offerZh": "Calvin Klein 男士经典拉链防撕裂面料飞行员夹克（4 色）$40 起，免运费。",
-   "officialUrl": "",
-   "regions": "United States",
-   "regionsEn": "United States",
-   "regionsZh": "美国",
-   "riskEn": "Price may vary by size, color, or stock; terms are subject to the merchant's page.",
-   "riskNote": "Price may vary by size, color, or stock; terms are subject to the merchant's page.",
-   "riskZh": "价格可能因尺码、颜色或库存而变化，活动规则以商家页面为准。",
-   "saved": false,
-   "sourceName": "X",
-   "sourceUrl": "https://x.com/Slickdeals/status/2123156942411506146",
-   "startsAt": null,
-   "status": "active",
-   "steps": [
-    "Open the deal link and go to the Calvin Klein product page.",
-    "Choose a color and size of the Classic Zip-Front Ripstop Bomber Jacket.",
-    "Add it to your cart and check out from $40 with free shipping."
-   ],
-   "stepsEn": [
-    "Open the deal link and go to the Calvin Klein product page.",
-    "Choose a color and size of the Classic Zip-Front Ripstop Bomber Jacket.",
-    "Add it to your cart and check out from $40 with free shipping."
-   ],
-   "stepsZh": [
-    "打开帖子链接，前往 Calvin Klein 商品页。",
-    "选择经典拉链防撕裂面料飞行员夹克的颜色与尺码。",
-    "加入购物车，$40 起结账并享免运费。"
-   ],
-   "title": "Calvin Klein Men's Classic Zip-Front Ripstop Bomber Jacket for $40 & More + Free Shipping",
-   "titleEn": "Calvin Klein Men's Classic Zip-Front Ripstop Bomber Jacket for $40 & More + Free Shipping",
-   "titleZh": "Calvin Klein 男士经典拉链防撕裂面料飞行员夹克 $40 起，免运费",
-   "valueText": "$40 + Free Shipping",
-   "valueTextEn": "$40 + Free Shipping",
-   "valueTextZh": "$40，免运费",
-   "valueUsd": 40,
-   "vendor": "Calvin Klein",
-   "verified": false,
-   "linkType": "source",
-   "accessUrl": "https://x.com/Slickdeals/status/2123156942411506146",
-   "regionCodes": [
-    "us"
-   ],
-   "collectedAt": "2026-11-18T21:54:55Z"
   },
   {
    "category": "food",
@@ -14072,62 +13845,6 @@
    "collectedAt": "2026-11-19T19:54:59Z"
   },
   {
-   "category": "ecommerce",
-   "conditions": "Free shipping with Prime membership. Other terms not specified in the source.",
-   "conditionsEn": "Free shipping with Prime membership. Other terms not specified in the source.",
-   "conditionsZh": "Prime 会员享免运费。其他条款来源未注明。",
-   "endsAt": null,
-   "firstSeenAt": "2026-11-18T23:34:50.610Z",
-   "freeType": "折扣优惠",
-   "lastVerifiedAt": "2026-11-18T23:34:47.316Z",
-   "market": "western",
-   "offer": "64-pack of 1.75-oz Doritos Flavored Tortilla Chips (Nacho Cheese) for $20, with free shipping for Prime members.",
-   "offerEn": "64-pack of 1.75-oz Doritos Flavored Tortilla Chips (Nacho Cheese) for $20, with free shipping for Prime members.",
-   "offerZh": "64 包 1.75 盎司 Doritos 纳乔芝士味玉米片售价 $20，Prime 会员免运费。",
-   "officialUrl": "",
-   "regions": "Not specified in source",
-   "regionsEn": "Not specified in source",
-   "regionsZh": "来源未注明",
-   "riskEn": "Price may vary and stock is limited; terms are subject to the retailer's page.",
-   "riskNote": "Price may vary and stock is limited; terms are subject to the retailer's page.",
-   "riskZh": "价格可能变动、库存有限，规则以零售商页面为准。",
-   "saved": false,
-   "sourceName": "X",
-   "sourceUrl": "https://x.com/Slickdeals/status/2123174547163611146",
-   "startsAt": null,
-   "status": "active",
-   "steps": [
-    "Open the deal page via the post link",
-    "Go to the Woot product page",
-    "Purchase the 64-pack for $20, with free shipping as a Prime member"
-   ],
-   "stepsEn": [
-    "Open the deal page via the post link",
-    "Go to the Woot product page",
-    "Purchase the 64-pack for $20, with free shipping as a Prime member"
-   ],
-   "stepsZh": [
-    "通过帖子链接打开优惠页面",
-    "进入 Woot 商品页",
-    "以 $20 购买 64 包装，Prime 会员享免运费"
-   ],
-   "title": "64-Pack 1.75-Oz Doritos Flavored Tortilla Chips (Nacho Cheese) $20 + Free Shipping with Prime",
-   "titleEn": "64-Pack 1.75-Oz Doritos Flavored Tortilla Chips (Nacho Cheese) $20 + Free Shipping with Prime",
-   "titleZh": "64 包 1.75 盎司 Doritos 纳乔芝士味玉米片 $20，Prime 会员免运费",
-   "valueText": "$20",
-   "valueTextEn": "$20",
-   "valueTextZh": "$20",
-   "valueUsd": 20,
-   "vendor": "Woot",
-   "verified": false,
-   "linkType": "source",
-   "accessUrl": "https://x.com/Slickdeals/status/2123174547163611146",
-   "regionCodes": [
-    "unspecified"
-   ],
-   "collectedAt": "2026-11-18T23:55:08Z"
-  },
-  {
    "category": "lifestyle",
    "conditions": "Not specified in source",
    "conditionsEn": "Not specified in source",
@@ -14294,6 +14011,62 @@
     "np"
    ],
    "collectedAt": "2026-11-11T15:33:57.881Z"
+  },
+  {
+   "category": "software",
+   "conditions": "需在活动结束前安装并激活终身授权；来源摘要提及 Windows 7 门槛。",
+   "conditionsEn": "Install and activate the lifetime license before the offer ends; the source summary mentions a Windows 7 requirement.",
+   "conditionsZh": "需在活动结束前安装并激活终身授权；来源摘要提及 Windows 7 门槛。",
+   "endsAt": null,
+   "firstSeenAt": "2026-11-19T15:35:45.489Z",
+   "freeType": "真正免费",
+   "lastVerifiedAt": "2026-11-19T21:36:13.295Z",
+   "market": "global",
+   "offer": "官方赠送 Vov Screen Recorder 终身授权，免费领取，原价 $19。",
+   "offerEn": "Vovsoft is giving away a free lifetime license for Vov Screen Recorder, originally $19.",
+   "offerZh": "官方赠送 Vov Screen Recorder 终身授权，免费领取，原价 $19。",
+   "officialUrl": "",
+   "regions": "全球",
+   "regionsEn": "Global",
+   "regionsZh": "全球",
+   "riskEn": "",
+   "riskNote": "",
+   "riskZh": "",
+   "saved": false,
+   "sourceName": "hao.itis.chat",
+   "sourceUrl": "https://hao.itis.chat/deal/25/",
+   "startsAt": null,
+   "status": "active",
+   "steps": [
+    "打开官方链接",
+    "下载 Vov Screen Recorder 安装包",
+    "在活动结束前安装并激活终身授权"
+   ],
+   "stepsEn": [
+    "Open the official link",
+    "Download the Vov Screen Recorder installer",
+    "Install and activate the lifetime license before the offer ends"
+   ],
+   "stepsZh": [
+    "打开官方链接",
+    "下载 Vov Screen Recorder 安装包",
+    "在活动结束前安装并激活终身授权"
+   ],
+   "title": "Vov Screen Recorder 免费领终身授权（原价 $19）",
+   "titleEn": "Vov Screen Recorder – Free Lifetime License (Originally $19)",
+   "titleZh": "Vov Screen Recorder 免费领终身授权（原价 $19）",
+   "valueText": "$19 终身授权",
+   "valueTextEn": "$19 lifetime license",
+   "valueTextZh": "$19 终身授权",
+   "valueUsd": 19,
+   "vendor": "Vovsoft",
+   "verified": false,
+   "linkType": "source",
+   "accessUrl": "https://hao.itis.chat/deal/25/",
+   "regionCodes": [
+    "global"
+   ],
+   "collectedAt": "2026-12-02T23:55:24Z"
   },
   {
    "category": "cnplatform",
