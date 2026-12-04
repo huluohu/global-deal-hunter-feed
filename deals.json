@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03T01:00:00Z",
+  "generatedAt": "2026-12-04T01:01:27.696383Z",
   "source": "GLOBAL DEAL HUNTER 情报中心",
   "version": 1,
-  "count": 353,
+  "count": 352,
   "categories": [
     {
       "key": "ai",
@@ -20280,68 +20280,6 @@
         "cn"
       ],
       "collectedAt": "2026-11-14T21:32:38.252Z"
-    },
-    {
-      "category": "bank",
-      "conditions": "需在支付宝内搜索黄金并完成任务；开户可领18元，买入820元黄金可领15元；买入后立即赎回手续费约3元，折算后约得12元；1万元档任务视情况参与，资格与活动期限来源未注明。",
-      "conditionsEn": "Search for Gold in Alipay and complete the tasks; opening an account gives 18 CNY, and buying 820 CNY of gold gives 15 CNY; redeeming immediately after purchase costs about 3 CNY in fees, leaving about 12 CNY from the 15 CNY reward; the 10,000 CNY tier is optional; eligibility and the offer period are not specified in the source.",
-      "conditionsZh": "需在支付宝内搜索黄金并完成任务；开户可领18元，买入820元黄金可领15元；买入后立即赎回手续费约3元，折算后约得12元；1万元档任务视情况参与，资格与活动期限来源未注明。",
-      "endsAt": null,
-      "firstSeenAt": "2026-11-21T23:33:38.544Z",
-      "freeType": "混合优惠",
-      "lastVerifiedAt": "2026-11-28T23:34:05.251Z",
-      "market": "asia",
-      "offer": "在支付宝搜索黄金做任务：开户领18元，买入820元黄金领15元；买入后可立即赎回，手续费约3元",
-      "offerEn": "In Alipay, search for Gold and complete tasks: open an account to get 18 CNY, and buy 820 CNY of gold to get 15 CNY; you can redeem immediately after buying, with a fee of about 3 CNY",
-      "offerZh": "在支付宝搜索黄金做任务：开户领18元，买入820元黄金领15元；买入后可立即赎回，手续费约3元",
-      "officialUrl": "",
-      "regions": "中国大陆",
-      "regionsEn": "Mainland China",
-      "regionsZh": "中国大陆",
-      "riskEn": "Buying gold involves fees and price fluctuations; rules are subject to the organizer's page.",
-      "riskNote": "买入黄金涉及手续费与价格波动，活动规则以主办方页面为准。",
-      "riskZh": "买入黄金涉及手续费与价格波动，活动规则以主办方页面为准。",
-      "saved": false,
-      "sourceName": "V2EX",
-      "sourceUrl": "https://www.v2ex.com/t/1258227",
-      "startsAt": null,
-      "status": "active",
-      "steps": [
-        "打开支付宝",
-        "搜索「黄金」并进入活动",
-        "完成开户任务领取18元",
-        "买入820元黄金领取15元",
-        "如需赎回，可买入后立即赎回（手续费约3元）"
-      ],
-      "stepsEn": [
-        "Open Alipay",
-        "Search for “Gold” and enter the promotion",
-        "Complete the account-opening task to get 18 CNY",
-        "Buy 820 CNY of gold to get 15 CNY",
-        "If needed, redeem immediately after buying (fee about 3 CNY)"
-      ],
-      "stepsZh": [
-        "打开支付宝",
-        "搜索「黄金」并进入活动",
-        "完成开户任务领取18元",
-        "买入820元黄金领取15元",
-        "如需赎回，可买入后立即赎回（手续费约3元）"
-      ],
-      "title": "支付宝黄金活动领18元、15元红包",
-      "titleEn": "Alipay Gold: Get 18 CNY and 15 CNY Red Packets",
-      "titleZh": "支付宝黄金活动领18元、15元红包",
-      "valueText": "18元、15元红包",
-      "valueTextEn": "18 CNY, 15 CNY packets",
-      "valueTextZh": "18元、15元红包",
-      "valueUsd": 4.58,
-      "vendor": "支付宝",
-      "verified": false,
-      "linkType": "source",
-      "accessUrl": "https://www.v2ex.com/t/1258227",
-      "regionCodes": [
-        "cn"
-      ],
-      "collectedAt": "2026-11-26T23:55:22Z"
     }
   ]
 }
