@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-12T01:05:49Z",
+ "generatedAt": "2026-12-12T13:02:04Z",
  "source": "GLOBAL DEAL HUNTER 情报中心",
  "version": 1,
- "count": 353,
+ "count": 352,
  "categories": [
   {
    "key": "ai",
@@ -6974,62 +6974,6 @@
     "vn"
    ],
    "collectedAt": "2026-11-19T15:55:20Z"
-  },
-  {
-   "category": "ecommerce",
-   "conditions": "Price $180; free shipping; 2026 model; other eligibility not stated in the source.",
-   "conditionsEn": "Price $180; free shipping; 2026 model; other eligibility not stated in the source.",
-   "conditionsZh": "售价 $180；免运费；2026 款；其他资格条件来源未注明。",
-   "endsAt": null,
-   "firstSeenAt": "2026-11-26T23:37:11.771Z",
-   "freeType": "折扣优惠",
-   "lastVerifiedAt": "2026-11-26T23:37:07.603Z",
-   "market": "western",
-   "offer": "55-inch Hisense QD5 Hi-QLED 4K UHD Smart Roku TV (2026) for $180 with free shipping.",
-   "offerEn": "55-inch Hisense QD5 Hi-QLED 4K UHD Smart Roku TV (2026) for $180 with free shipping.",
-   "offerZh": "55 英寸 Hisense QD5 Hi-QLED 4K UHD 智能 Roku 电视（2026 款），售价 $180，免运费。",
-   "officialUrl": "",
-   "regions": "美国",
-   "regionsEn": "United States",
-   "regionsZh": "美国",
-   "riskEn": "Price may vary with stock; refer to the merchant page for the terms.",
-   "riskNote": "价格可能随库存变化，请以商家页面为准。",
-   "riskZh": "价格可能随库存变化，请以商家页面为准。",
-   "saved": false,
-   "sourceName": "X",
-   "sourceUrl": "https://x.com/Slickdeals/status/2126053959487885456",
-   "startsAt": null,
-   "status": "active",
-   "steps": [
-    "Open the deal link.",
-    "Go to the product page for the 55-inch Hisense QD5 TV.",
-    "Add the TV to cart and check out with free shipping."
-   ],
-   "stepsEn": [
-    "Open the deal link.",
-    "Go to the product page for the 55-inch Hisense QD5 TV.",
-    "Add the TV to cart and check out with free shipping."
-   ],
-   "stepsZh": [
-    "打开帖子中的优惠链接。",
-    "进入 55 英寸 Hisense QD5 电视商品页面。",
-    "将电视加入购物车并以免运费方式结账。"
-   ],
-   "title": "55\" Hisense QD5 Hi-QLED 4K UHD Smart Roku TV (2026) $180 + Free Shipping",
-   "titleEn": "55\" Hisense QD5 Hi-QLED 4K UHD Smart Roku TV (2026) $180 + Free Shipping",
-   "titleZh": "55 英寸 Hisense QD5 Hi-QLED 4K UHD 智能 Roku 电视（2026 款），$180 包邮",
-   "valueText": "$180",
-   "valueTextEn": "$180",
-   "valueTextZh": "$180",
-   "valueUsd": 180,
-   "vendor": "Hisense",
-   "verified": false,
-   "linkType": "source",
-   "accessUrl": "https://x.com/Slickdeals/status/2126053959487885456",
-   "regionCodes": [
-    "us"
-   ],
-   "collectedAt": "2026-11-26T23:55:22Z"
   },
   {
    "category": "membership",
