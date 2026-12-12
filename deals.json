@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-10T23:55:08Z",
+ "generatedAt": "2026-12-12T01:05:49Z",
  "source": "GLOBAL DEAL HUNTER 情报中心",
  "version": 1,
- "count": 354,
+ "count": 353,
  "categories": [
   {
    "key": "ai",
@@ -9604,65 +9604,6 @@
     "us"
    ],
    "collectedAt": "2026-11-21T01:55:09Z"
-  },
-  {
-   "category": "bank",
-   "conditions": "Deposit $1,000 to receive $100 in a stock or ETF of your choice; no other conditions, such as any holding period, stated in the source.",
-   "conditionsEn": "Deposit $1,000 to receive $100 in a stock or ETF of your choice; no other conditions, such as any holding period, stated in the source.",
-   "conditionsZh": "入金 $1,000 后可自选一只股票或 ETF 获 $100；来源未注明持有期限等其他条件。",
-   "endsAt": null,
-   "firstSeenAt": "2026-11-20T13:36:36.062Z",
-   "freeType": "需要充值",
-   "lastVerifiedAt": "2026-11-20T13:36:33.445Z",
-   "market": "western",
-   "offer": "Get $100 in a stock or ETF of your choice after making a $1,000 deposit.",
-   "offerEn": "Get $100 in a stock or ETF of your choice after making a $1,000 deposit.",
-   "offerZh": "入金 $1,000 后，可自选一只股票或 ETF 获得 $100。",
-   "officialUrl": "",
-   "regions": "United States",
-   "regionsEn": "United States",
-   "regionsZh": "美国",
-   "riskEn": "The value of the gifted stock fluctuates with share prices; the $1,000 deposit ties up funds.",
-   "riskNote": "The value of the gifted stock fluctuates with share prices; the $1,000 deposit ties up funds.",
-   "riskZh": "获赠股票价值随股价波动；需入金 $1,000，资金会被占用。",
-   "saved": false,
-   "sourceName": "bestreferrallinks.com",
-   "sourceUrl": "https://bestreferrallinks.com/free-stocks-apps",
-   "startsAt": null,
-   "status": "active",
-   "steps": [
-    "Open the link",
-    "Sign up for a Public account",
-    "Deposit $1,000",
-    "Choose a stock or ETF to receive $100 in"
-   ],
-   "stepsEn": [
-    "Open the link",
-    "Sign up for a Public account",
-    "Deposit $1,000",
-    "Choose a stock or ETF to receive $100 in"
-   ],
-   "stepsZh": [
-    "打开链接",
-    "注册 Public 账户",
-    "入金 $1,000",
-    "自选一只股票或 ETF 领取 $100"
-   ],
-   "title": "Public – $100 in a stock or ETF of your choice after a $1,000 deposit",
-   "titleEn": "Public – $100 in a stock or ETF of your choice after a $1,000 deposit",
-   "titleZh": "Public——入金 $1,000 后自选股票或 ETF 获 $100",
-   "valueText": "$100 in stock or ETF",
-   "valueTextEn": "$100 in stock or ETF",
-   "valueTextZh": "$100 股票或 ETF",
-   "valueUsd": 100,
-   "vendor": "Public",
-   "verified": false,
-   "linkType": "source",
-   "accessUrl": "https://bestreferrallinks.com/free-stocks-apps",
-   "regionCodes": [
-    "us"
-   ],
-   "collectedAt": "2026-11-26T23:55:22Z"
   },
   {
    "category": "crypto",
