@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-12T23:55:16Z",
+ "generatedAt": "2026-12-13T13:02:05Z",
  "source": "GLOBAL DEAL HUNTER 情报中心",
  "version": 1,
- "count": 358,
+ "count": 357,
  "categories": [
   {
    "key": "ai",
@@ -17721,65 +17721,6 @@
     "cn"
    ],
    "collectedAt": "2026-11-21T09:54:36Z"
-  },
-  {
-   "category": "cnplatform",
-   "conditions": "88VIP付费会员限定，需年付¥88；生日红包限生日当天领取；App内领取/需登录",
-   "conditionsEn": "88VIP paid members only, ¥88 per year; the birthday red packet is claimable only on the member's birthday; App-only claim / sign-in required",
-   "conditionsZh": "88VIP付费会员限定，需年付¥88；生日红包限生日当天领取；App内领取/需登录",
-   "endsAt": null,
-   "firstSeenAt": "2026-11-17T23:35:07.272Z",
-   "freeType": "混合优惠",
-   "lastVerifiedAt": "2026-11-18T03:37:53.571Z",
-   "market": "asia",
-   "offer": "开通淘宝88VIP会员（年付¥88），可享会员专属消费券、折扣、红包、指定商品全场包邮、积分兑换等权益，生日当天可领取¥88红包。",
-   "offerEn": "Join Taobao 88VIP for ¥88 per year to enjoy member-exclusive coupons, discounts, red packets, free shipping on selected items, points redemption and other benefits, plus a ¥88 red packet on your birthday.",
-   "offerZh": "开通淘宝88VIP会员（年付¥88），可享会员专属消费券、折扣、红包、指定商品全场包邮、积分兑换等权益，生日当天可领取¥88红包。",
-   "officialUrl": "",
-   "regions": "中国大陆",
-   "regionsEn": "Mainland China",
-   "regionsZh": "中国大陆",
-   "riskEn": "",
-   "riskNote": "",
-   "riskZh": "",
-   "saved": false,
-   "sourceName": "m.maijiaw.com",
-   "sourceUrl": "https://m.maijiaw.com/article/650862",
-   "startsAt": null,
-   "status": "active",
-   "steps": [
-    "打开淘宝APP并登录账号",
-    "进入88VIP会员页面",
-    "支付¥88/年开通88VIP会员",
-    "按页面提示领取会员消费券、运费券等权益，生日当天领取¥88红包"
-   ],
-   "stepsEn": [
-    "Open the Taobao app and sign in.",
-    "Go to the 88VIP membership page.",
-    "Pay ¥88 per year to join 88VIP.",
-    "Claim member coupons, shipping coupons and other benefits as prompted, and claim the ¥88 red packet on your birthday."
-   ],
-   "stepsZh": [
-    "打开淘宝APP并登录账号",
-    "进入88VIP会员页面",
-    "支付¥88/年开通88VIP会员",
-    "按页面提示领取会员消费券、运费券等权益，生日当天领取¥88红包"
-   ],
-   "title": "淘宝88VIP",
-   "titleEn": "Taobao 88VIP Membership",
-   "titleZh": "淘宝88VIP",
-   "valueText": "生日领 ¥88 红包",
-   "valueTextEn": "¥88 birthday red packet",
-   "valueTextZh": "生日领 ¥88 红包",
-   "valueUsd": 12.22,
-   "vendor": "淘宝",
-   "verified": false,
-   "linkType": "source",
-   "accessUrl": "https://m.maijiaw.com/article/650862",
-   "regionCodes": [
-    "cn"
-   ],
-   "collectedAt": "2026-12-12T23:55:16Z"
   },
   {
    "category": "cnplatform",
